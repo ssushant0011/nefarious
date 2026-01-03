@@ -1,24 +1,24 @@
-celery==4.4.7
+celery==5.6.1
 dj-database-url==0.5.0
-Django==3.0.2
-django-filter==2.2.0
-djangorestframework==3.11.0
+Django==4.2.27
+django-filter==25.2
+djangorestframework==3.15.2
 jsonfield2==3.1.0
 redis==3.3.11
 regex==2022.4.24
-requests==2.22.0
+requests==2.32.4
 # tmdbsimple - forked version including languages
 git+https://github.com/lardbit/tmdbsimple.git
 transmissionrpc==0.11
 uvicorn[standard]==0.18.1
 whitenoise==5.0.1
-starlette==0.13.1
+starlette==0.49.1
 websocket-client==0.57.0
 django-redis==4.11.0
 celery-once==3.0.1
 Unidecode==1.1.2
 psycopg2-binary==2.9.3
-apprise==0.9.3
-cryptography<3.4  # before rust requirement
+apprise==1.9.6
+cryptography<46.1  # before rust requirement
 numpy==1.22.2
-opencv-contrib-python-headless==4.5.5.62
+opencv-contrib-python-headless==4.8.1.78
